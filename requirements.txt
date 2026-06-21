@@ -1,0 +1,9 @@
+anthropic>=0.40.0
+neo4j>=5.0.0
+tavily-python>=0.3.0
+firecrawl-py>=1.0.0
+python-dotenv>=1.0.0
+click>=8.1.0
+langgraph>=0.2.0
+rich>=13.0.0
+tenacity>=8.0.0
